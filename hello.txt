@@ -1,2 +1,2 @@
-﻿Hello from GitHub!
+﻿Hello from Local!
 This is my second line.
